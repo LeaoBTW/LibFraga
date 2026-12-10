@@ -1,3 +1,9 @@
+> **Academic team project** (Instituto Vianna Júnior, 2025). Library management system: books, loans, fines and reports, with role-based access (admin, librarian, student). Next.js, TypeScript, Prisma, SQLite.
+>
+> **My part:** authentication (bcrypt, JSON Web Tokens and NextAuth), the API routes for auth, books, fines, loans, reports and users, the role model in the database, the Prisma setup, and the final round of pages (books, users, login, reports).
+>
+> *Projeto acadêmico em grupo. Minha parte: autenticação (bcrypt, JWT, NextAuth), as rotas da API, os papéis de usuário no banco, a configuração do Prisma e as páginas finais.*
+
 Modelos do Banco de Dados
 Criei 4 modelos principais no prisma/schema.prisma:
 1. User (Usuários)
